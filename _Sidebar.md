@@ -1,5 +1,5 @@
-- Data formats
--- [Product](Product data format)
+Data formats
+- [Product](product)
  - Category
  - Attribute
  - TaxRule
