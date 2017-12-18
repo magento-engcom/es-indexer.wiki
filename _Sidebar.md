@@ -1,6 +1,6 @@
 Data formats
 - [Product](product)
- - Category
- - Attribute
- - TaxRule
-Example queries
+- [Attribute](attribute)
+- [TaxRule](taxrule-data-format)
+- [Category](category-data-format)
+[Example queries](example-queries)
