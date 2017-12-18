@@ -1,4 +1,4 @@
-1. [Data formats](/)
+1. [Data formats](https://github.com/magento-engcom/es-indexer/wiki)
 * [Product](Product-data-format)
 * [Attribute](Attribute-data-format)
 * [TaxRule](Taxrule-data-format)
